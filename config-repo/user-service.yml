@@ -1,0 +1,9 @@
+
+server:
+  port: 5001
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/airline_user
+    username: root
+    password: manhkoiii123

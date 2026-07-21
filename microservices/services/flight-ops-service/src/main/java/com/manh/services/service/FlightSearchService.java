@@ -1,0 +1,17 @@
+package com.manh.services.service;
+
+
+import com.manh.common_lib.payload.request.FlightSearchRequest;
+import com.manh.common_lib.payload.response.FlightInstanceResponse;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+
+
+public interface FlightSearchService {
+
+    Page<FlightInstanceResponse> searchFlights(
+            FlightSearchRequest request,
+            Pageable pageable
+    );
+
+}
